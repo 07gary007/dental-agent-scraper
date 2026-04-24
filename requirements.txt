@@ -1,0 +1,15 @@
+# AI Agent Framework
+langchain==0.1.0
+langchain-openai==0.0.5
+langgraph==0.0.20
+
+# Web scraping
+playwright==1.40.0
+beautifulsoup4==4.12.2
+
+# Data Processing
+pandas>=2.2.0
+openpyxl==3.1.2
+
+# Managing API Keys
+python-dotenv==1.0.0
